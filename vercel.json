@@ -1,0 +1,4 @@
+{
+  "buildCommand": "node scripts/check-deployment-seed.mjs && next build",
+  "framework": "nextjs"
+}

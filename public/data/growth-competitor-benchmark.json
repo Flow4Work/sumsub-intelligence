@@ -1,0 +1,147 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Sumsub",
+      "domain": "sumsub.com",
+      "visits": 2000000,
+      "search": 7.6,
+      "direct": 68.8,
+      "source": "https://vaneform.com/e/sumsub-com",
+      "period": "2026-11-01",
+      "group": "base"
+    },
+    {
+      "name": "Persona",
+      "domain": "withpersona.com",
+      "visits": 15050000,
+      "search": 5.2,
+      "direct": 48.4,
+      "source": "https://vaneform.com/e/withpersona-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "Veriff",
+      "domain": "veriff.com",
+      "visits": 2340000,
+      "search": 9.2,
+      "direct": 21,
+      "source": "https://vaneform.com/e/veriff-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "Onfido",
+      "domain": "onfido.com",
+      "visits": 963660,
+      "search": 5.3,
+      "direct": 77.6,
+      "source": "https://vaneform.com/e/onfido-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "iDenfy",
+      "domain": "idenfy.com",
+      "visits": 232500,
+      "search": 4.9,
+      "direct": 78.4,
+      "source": "https://vaneform.com/e/idenfy-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "Shufti Pro",
+      "domain": "shuftipro.com",
+      "visits": 123980,
+      "search": 5.7,
+      "direct": 63.2,
+      "source": "https://vaneform.com/e/shuftipro-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "ComplyAdvantage",
+      "domain": "complyadvantage.com",
+      "visits": 110930,
+      "search": 14.2,
+      "direct": 60.3,
+      "source": "https://vaneform.com/e/complyadvantage-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "Jumio",
+      "domain": "jumio.com",
+      "visits": 73480,
+      "search": 26,
+      "direct": 48.4,
+      "source": "https://vaneform.com/e/jumio-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "IDnow",
+      "domain": "idnow.io",
+      "visits": 67720,
+      "search": 27.6,
+      "direct": 53.3,
+      "source": "https://vaneform.com/e/idnow-io",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "Alloy",
+      "domain": "alloy.com",
+      "visits": 57230,
+      "search": 16.1,
+      "direct": 58.1,
+      "source": "https://vaneform.com/e/alloy-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "Chainalysis",
+      "domain": "chainalysis.com",
+      "visits": 283680,
+      "search": 21.8,
+      "direct": 65.2,
+      "source": "https://vaneform.com/e/chainalysis-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "Socure",
+      "domain": "socure.com",
+      "visits": 635320,
+      "search": 8.9,
+      "direct": 66.7,
+      "source": "https://vaneform.com/e/socure-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "ID.me",
+      "domain": "id.me",
+      "visits": 50510000,
+      "search": 4.5,
+      "direct": 13.4,
+      "source": "https://vaneform.com/e/id-me",
+      "period": "2026-11-01",
+      "group": "verification"
+    },
+    {
+      "name": "Yoti",
+      "domain": "yoti.com",
+      "visits": 21220000,
+      "search": 1.8,
+      "direct": 40.9,
+      "source": "https://vaneform.com/e/yoti-com",
+      "period": "2026-11-01",
+      "group": "verification"
+    }
+  ]
+}

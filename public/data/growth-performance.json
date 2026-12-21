@@ -1,0 +1,110 @@
+{
+  "collectedAt": "2026-12-21",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/sumsub-com",
+  "crosscheck": "https://www.similarweb.com/website/sumsub.com/",
+  "kind": "external estimate",
+  "notes": "Vaneform reports about 2.00M visits for November 2026, down 12.35% from October; October is derived from that change. Earlier months require a Vaneform sign-in and are not included. mom for October is a placeholder (unused by the dashboard).",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 2281854,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 2000000,
+      "mom": -12.35
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      68.8
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      10.1
+    ],
+    [
+      "Search",
+      "검색",
+      7.6
+    ],
+    [
+      "Email",
+      "이메일",
+      7
+    ],
+    [
+      "Social",
+      "소셜 미디어",
+      4.1
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      1.2
+    ],
+    [
+      "Display",
+      "디스플레이",
+      0.8
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      0.3
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      16
+    ],
+    [
+      "Germany",
+      "독일",
+      8.2
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      6.4
+    ],
+    [
+      "India",
+      "인도",
+      4.5
+    ],
+    [
+      "Peru",
+      "페루",
+      4
+    ],
+    [
+      "Others",
+      "기타",
+      60.9
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 164,
+    "pagesPerVisit": 3.5,
+    "bounceRate": 50.41
+  },
+  "funnelSource": "https://careers.sumsub.com/jobs/8269151-marketing-automation-specialist-middle",
+  "terms": "https://sumsub.com/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/sumsub.com/overview/"
+  }
+}

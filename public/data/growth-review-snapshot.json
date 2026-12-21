@@ -1,0 +1,603 @@
+{
+  "checkedAt": "2026-12-21",
+  "ratings": [
+    {
+      "companyId": "sumsub",
+      "company": "Sumsub",
+      "platform": "G2",
+      "rating": 4.6,
+      "reviewCount": 133,
+      "url": "https://www.g2.com/products/sumsub/reviews",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 7,
+        "4": 24,
+        "5": 102
+      }
+    },
+    {
+      "companyId": "sumsub",
+      "company": "Sumsub",
+      "platform": "Capterra",
+      "rating": 4.7,
+      "reviewCount": 73,
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "companyId": "sumsub",
+      "company": "Sumsub",
+      "platform": "Trustpilot",
+      "rating": 1.2,
+      "reviewCount": 295,
+      "url": "https://www.trustpilot.com/review/sumsub.com",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": 257,
+        "2": 5,
+        "3": 1,
+        "4": 5,
+        "5": 27
+      }
+    },
+    {
+      "companyId": "sumsub",
+      "company": "Sumsub",
+      "platform": "TrustRadius",
+      "rating": 4.35,
+      "reviewCount": 3,
+      "url": "https://www.trustradius.com/products/sumsub/reviews",
+      "collectedAt": "2026-12-21"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "trustpilot-153448bd0b73",
+      "topic": "verification",
+      "url": "https://www.trustpilot.com/reviews/6b27e51462ef54254029997f",
+      "rating": 1,
+      "titleI18n": [
+        "Repeated facial recognition failures with no explanation",
+        "이유 없이 얼굴 인식 반복 실패"
+      ],
+      "summary": [
+        "Reviewer reports repeated facial recognition failures with no reason given, blocking a $35 withdrawal.",
+        "검토자는 이유 없이 얼굴 인식이 반복 실패해 35달러 출금이 막혔다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-05a26ab17d10",
+      "topic": "coverage",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13147877",
+      "rating": 2.5,
+      "titleI18n": [
+        "Flexible Rules Setup for KYC Cases and AML Screening",
+        "KYC 케이스·AML 스크리닝의 유연한 규칙 설정"
+      ],
+      "summary": [
+        "Reviewer likes the flexible rules setup for KYC cases and AML screening but reports too many invalid links in news and advice results.",
+        "검토자는 KYC 케이스와 AML 스크리닝의 유연한 규칙 설정은 좋지만 뉴스·자문 결과에 유효하지 않은 링크가 너무 많다고 밝혔다."
+      ]
+    },
+    {
+      "id": "trustpilot-5c1bd22f663c",
+      "topic": "verification",
+      "url": "https://www.trustpilot.com/reviews/6afb2afdb1af6e4e0c938941",
+      "rating": 1,
+      "titleI18n": [
+        "Negative 10 stars",
+        "마이너스 10점"
+      ],
+      "summary": [
+        "Reviewer says identity checks fail every time with a duplicate-account message, causing lost earnings.",
+        "검토자는 다른 계정이 있다는 메시지와 함께 매번 본인 확인에 실패해 수익을 잃었다고 밝혔다."
+      ]
+    },
+    {
+      "id": "capterra-e5c541c11ccb",
+      "topic": "support",
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "rating": 4.5,
+      "titleI18n": [
+        "Highly Customisable Product with Top-Notch Support and Professionalism",
+        "맞춤 설정이 뛰어나고 지원·전문성이 훌륭한 제품"
+      ],
+      "summary": [
+        "Reviewer praises product customisation and a hands-on representative but says chat conversations can take time to resolve.",
+        "검토자는 제품 맞춤 설정과 적극적인 담당자를 높이 평가하면서도 채팅 문의 해결에 시간이 걸린다고 밝혔다."
+      ]
+    },
+    {
+      "id": "trustpilot-4586b01da895",
+      "topic": "verification",
+      "url": "https://www.trustpilot.com/reviews/6aed2fd141ef57b62997b9f2",
+      "rating": 1,
+      "titleI18n": [
+        "Worst Verification service that exists",
+        "존재하는 최악의 인증 서비스"
+      ],
+      "summary": [
+        "Reviewer says the service rejects even clear pictures and Face ID, calling it the worst verification service.",
+        "검토자는 선명한 사진과 Face ID도 거부하는 최악의 검증 서비스라고 밝혔다."
+      ]
+    },
+    {
+      "id": "trustpilot-eb4408057932",
+      "topic": "verification",
+      "url": "https://www.trustpilot.com/reviews/6aea318b76d6569c490e6bff",
+      "rating": 1,
+      "titleI18n": [
+        "Extremely poor identity verification system – Frustrating experience",
+        "매우 부실한 본인 확인 시스템, 답답한 경험"
+      ],
+      "summary": [
+        "Reviewer calls the identity verification system extremely frustrating, citing problems with Sumsub's AI recognition.",
+        "검토자는 Sumsub의 AI 인식 문제를 이유로 본인 확인 시스템이 극도로 답답하다고 밝혔다."
+      ]
+    },
+    {
+      "id": "trustpilot-412e3baf511b",
+      "topic": "coverage",
+      "url": "https://www.trustpilot.com/reviews/6ae672515fc63babfa64ea9a",
+      "rating": 1,
+      "titleI18n": [
+        "Total crap company",
+        "형편없는 회사"
+      ],
+      "summary": [
+        "Reviewer says the system flagged him as a politically exposed person because someone with the same first name appeared in a city council.",
+        "검토자는 같은 이름을 가진 다른 사람이 시의회에 있었다는 이유로 자신이 정치인(PEP)으로 표시되었다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-57aed43a4386",
+      "topic": "verification",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13781190",
+      "rating": 5,
+      "titleI18n": [
+        "Fast, Smooth Verification with Liveness Checks and Document Scanning",
+        "라이브니스 검사·서류 스캔으로 빠르고 매끄러운 인증"
+      ],
+      "summary": [
+        "Reviewer likes the liveness check and document scanning for making verification faster and smoother.",
+        "검토자는 라이브니스 검사와 서류 스캔 덕분에 검증이 더 빨라지고 매끄러워졌다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-312264487c4a",
+      "topic": "dashboard",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13736798",
+      "rating": 5,
+      "titleI18n": [
+        "Makes KYC and KYT Easy and Saves Us a Lot of Time",
+        "KYC·KYT를 쉽게 만들어 시간을 크게 절약"
+      ],
+      "summary": [
+        "Reviewer says KYC and KYT are easy and save time, but finds search frustrating because it does not surface related results.",
+        "검토자는 KYC와 KYT가 쉽고 시간을 절약해 준다고 하면서도 검색어를 전부 입력해야 하고 관련 결과가 나오지 않아 불편하다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-d9347ba6fc8c",
+      "topic": "integrations",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13649221",
+      "rating": 5,
+      "titleI18n": [
+        "Thorough, Mature KYC Platform with Smooth Integration and Responsive Support",
+        "원활한 연동과 빠른 지원의 성숙한 KYC 플랫폼"
+      ],
+      "summary": [
+        "Reviewer describes smooth integration and responsive support, with a learning curve caused by the many available settings.",
+        "검토자는 원활한 연동과 빠른 지원을 언급하면서도 다양한 설정 옵션으로 인한 학습 곡선이 있다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-ec13d0b4eb14",
+      "topic": "integrations",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13649692",
+      "rating": 4.5,
+      "titleI18n": [
+        "Highly Versatile, Configurable Platform for Building a Compliance Program in One Place",
+        "컴플라이언스 프로그램을 한곳에 구성하는 다재다능한 플랫폼"
+      ],
+      "summary": [
+        "Reviewer values the configurable compliance tooling but reports weak Crystal Intelligence wallet screening and missing SAR/STR filing integrations for the US and Canada.",
+        "검토자는 설정 가능한 컴플라이언스 도구를 높이 평가하면서도 Crystal Intelligence 지갑 스크리닝 정보가 부족하고 미국·캐나다 SAR/STR 신고 연동이 없다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-0152e26b60e6",
+      "topic": "pricing",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13645176",
+      "rating": 5,
+      "titleI18n": [
+        "Customizable KYC/TM Features with a Support Team That Finds the Right Fit",
+        "맞춤형 KYC·거래모니터링과 맞는 해법을 찾아주는 지원팀"
+      ],
+      "summary": [
+        "Reviewer praises customizable KYC and transaction monitoring features and the support team, but notes a high base cost for the KYB service.",
+        "검토자는 맞춤 설정 가능한 KYC·거래모니터링 기능과 지원팀을 높이 평가하면서도 KYB 서비스의 기본 비용이 높다고 밝혔다."
+      ]
+    },
+    {
+      "id": "trustpilot-425e77cb2115",
+      "topic": "verification",
+      "url": "https://www.trustpilot.com/reviews/6ab2be09c8f76e2a9da94b3d",
+      "rating": 4,
+      "titleI18n": [
+        "75 dollars verification I was blocked",
+        "75달러 인증 중 차단됨"
+      ],
+      "summary": [
+        "Reviewer reports being blocked during a 75-dollar verification.",
+        "검토자는 75달러 확인 과정에서 차단되었다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-d6221be59a2c",
+      "topic": "onboarding",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13174685",
+      "rating": 5,
+      "titleI18n": [
+        "Sumsub: Reliable and Feature-Rich Identity Verification Solution",
+        "신뢰할 수 있고 기능이 풍부한 신원 인증 솔루션"
+      ],
+      "summary": [
+        "Reviewer praises the intuitive platform, smooth integration and fast, reliable AI-powered verification.",
+        "검토자는 직관적인 플랫폼과 원활한 연동, 빠르고 안정적인 AI 기반 인증을 높이 평가했다."
+      ]
+    },
+    {
+      "id": "g2-d17a4efd5465",
+      "topic": "verification",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13168750",
+      "rating": 4,
+      "titleI18n": [
+        "Summy AI Automations Shine with a Sleek New Dashboard",
+        "새 대시보드와 돋보이는 Summy AI 자동화"
+      ],
+      "summary": [
+        "Reviewer likes the new Summy AI automations and dashboard but reports undetected duplicate accounts that caused a loss of funds twice.",
+        "검토자는 새로운 Summy AI 자동화와 대시보드는 마음에 들지만 중복 계정이 탐지되지 않아 두 번 자금 손실이 있었다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-9e97a75814e1",
+      "topic": "support",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13158650",
+      "rating": 2.5,
+      "titleI18n": [
+        "Readable UI, but Limited Configuration Control and Unhelpful Support",
+        "읽기 쉬운 UI, 그러나 제한적인 설정 권한과 무심한 지원"
+      ],
+      "summary": [
+        "Reviewer reports limited client control over configuration and thresholds, unhelpful support lacking technical knowledge, and delays in contract review.",
+        "검토자는 설정과 임계값에 대한 고객 통제권이 부족하고 지원팀이 기술 지식 없이 핵심 문제를 다루지 않으며 계약 검토도 지연됐다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-9687e4f3c7a7",
+      "topic": "dashboard",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13149859",
+      "rating": 5,
+      "titleI18n": [
+        "Highly Configurable with a Very Responsive Account Manager",
+        "높은 설정성과 빠르게 응답하는 어카운트 매니저"
+      ],
+      "summary": [
+        "Reviewer praises configurability and a responsive account manager but says the UI is less user-friendly than Persona and notes frequent system malfunctions.",
+        "검토자는 높은 설정성과 빠르게 응답하는 어카운트 매니저를 높이 평가하면서도 UI는 Persona보다 못하고 시스템 오류가 잦다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-b406adf80b84",
+      "topic": "pricing",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13134930",
+      "rating": 4.5,
+      "titleI18n": [
+        "Reliable, Scalable KYC/AML with Responsive Support from Sumsub",
+        "안정적이고 확장 가능한 KYC/AML과 빠른 지원"
+      ],
+      "summary": [
+        "Reviewer reports reliable high-volume KYC/AML processing and a responsive customer success team but wants clearer pricing transparency and usage breakdowns.",
+        "검토자는 안정적인 대량 KYC/AML 처리와 빠른 대응의 고객 성공팀을 언급하면서도 가격 투명성과 서비스별 사용량 내역이 더 명확하기를 바란다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-d76d4b5849ad",
+      "topic": "integrations",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13123370",
+      "rating": 4.5,
+      "titleI18n": [
+        "Wide Product Support and Fast, Helpful SamSung Customer Support",
+        "다양한 제품과 빠르고 유용한 고객 지원"
+      ],
+      "summary": [
+        "Reviewer likes the product variety and fast support but wants better end-customer features and more detail in webhook payloads.",
+        "검토자는 다양한 제품과 빠른 지원을 높이 평가하면서도 최종 사용자용 기능과 웹훅으로 전달되는 정보가 더 충분하기를 바란다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-9f814945e185",
+      "topic": "dashboard",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13120817",
+      "rating": 4,
+      "titleI18n": [
+        "Multi-Layer Security for Peace of Mind",
+        "안심을 주는 다층 보안"
+      ],
+      "summary": [
+        "Reviewer appreciates the layered security checks but finds manual approvals unclear because only an \"Action Needed\" status is shown.",
+        "검토자는 다층 보안 검사는 좋지만 \"Action Needed\" 상태만 표시되어 수동 승인이 불분명하다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-3501b63ac07b",
+      "topic": "reporting",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-13104584",
+      "rating": 4.5,
+      "titleI18n": [
+        "Easy to Customize and Use, with a Knowledgeable Team",
+        "사용과 맞춤이 쉽고 전문성 있는 팀"
+      ],
+      "summary": [
+        "Reviewer finds the platform easy to customize but says metrics are hard to obtain and training for new features is sometimes inadequate.",
+        "검토자는 플랫폼의 맞춤 설정과 사용이 쉽다고 하면서도 지표를 얻기 어렵고 신규 기능 교육이 때때로 부족하다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-598c534855cc",
+      "topic": "verification",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-12601705",
+      "rating": 5,
+      "titleI18n": [
+        "Fast, Well-Structured UI With Seamless Platform Integration",
+        "빠르고 정돈된 UI와 원활한 플랫폼 연동"
+      ],
+      "summary": [
+        "Reviewer praises the well-structured UI and fast back-office integration but reports recent name and data extraction accuracy issues requiring manual review.",
+        "검토자는 잘 정돈된 UI와 빠른 백오피스 연동을 높이 평가하면서도 최근 이름·정보 추출 정확도 문제로 수동 검토가 늘었다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-48d651fd9c56",
+      "topic": "verification",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-12589526",
+      "rating": 5,
+      "titleI18n": [
+        "Sumsub: Reliable KYC Verification with Excellent Features and Monitoring",
+        "뛰어난 기능과 모니터링을 갖춘 신뢰할 수 있는 KYC 인증"
+      ],
+      "summary": [
+        "Reviewer calls Sumsub their go-to for KYC with strong transaction monitoring but notes it sometimes reads data wrong from KYC documents.",
+        "검토자는 Sumsub을 KYC의 기본 도구로 꼽으며 거래 모니터링이 훌륭하다고 하면서도 KYC 서류의 데이터를 가끔 잘못 읽는다고 밝혔다."
+      ]
+    },
+    {
+      "id": "capterra-133e51d3f688",
+      "topic": "integrations",
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "rating": 5,
+      "titleI18n": [
+        "Great SDK and painless integration",
+        "훌륭한 SDK와 수월한 연동"
+      ],
+      "summary": [
+        "Reviewer praises the documentation, Web SDK and webhooks but says advanced API features could be better documented and pricing took time to understand.",
+        "검토자는 문서와 Web SDK, 웹훅을 높이 평가하면서도 고급 API 기능의 문서화가 부족하고 가격 구조를 이해하는 데 시간이 걸렸다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-05e10dc79715",
+      "topic": "verification",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-11961706",
+      "rating": 3.5,
+      "titleI18n": [
+        "A Comprehensive Tool, But Is It Genuinely Secure?",
+        "포괄적인 도구이지만 정말 안전한가?"
+      ],
+      "summary": [
+        "Reviewer finds the feature set comprehensive but worries that verification can be too easy to bypass and the platform is complex.",
+        "검토자는 기능이 포괄적이지만 검증이 너무 쉽게 우회될 수 있고 플랫폼이 복잡하다는 점을 우려한다고 밝혔다."
+      ]
+    },
+    {
+      "id": "capterra-db7c2b99292b",
+      "topic": "pricing",
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "rating": 4,
+      "titleI18n": [
+        "Seamless and Scalable KYC Solution for Fast-Growing Teams",
+        "빠르게 성장하는 팀을 위한 원활하고 확장 가능한 KYC"
+      ],
+      "summary": [
+        "Reviewer praises automated KYC flows and regional rule flexibility but reports delayed support responses at peak times and wants more pricing transparency.",
+        "검토자는 자동화된 KYC 흐름과 지역별 규칙 유연성을 높이 평가하면서도 혼잡 시기 지원 응답 지연과 가격 투명성 부족을 지적했다."
+      ]
+    },
+    {
+      "id": "g2-98555084eee4",
+      "topic": "dashboard",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-10757015",
+      "rating": 3.5,
+      "titleI18n": [
+        "Sumsub review",
+        "Sumsub 리뷰"
+      ],
+      "summary": [
+        "Reviewer likes quick identity verification but reports occasional website downtime and slow browsing.",
+        "검토자는 빠른 본인 확인은 좋지만 가끔 웹사이트가 다운되고 탐색 속도가 느리다고 밝혔다."
+      ]
+    },
+    {
+      "id": "capterra-eb078a390dd7",
+      "topic": "dashboard",
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "rating": 5,
+      "titleI18n": [
+        "Highly recommended all-in-one service",
+        "강력 추천하는 올인원 서비스"
+      ],
+      "summary": [
+        "Reviewer likes the constantly expanding feature set but says the new applicant page interface is worse and support sometimes answers slowly.",
+        "검토자는 계속 늘어나는 기능을 높이 평가하면서도 새 지원자 페이지 인터페이스가 더 나빠졌고 지원팀 응답이 가끔 느리다고 밝혔다."
+      ]
+    },
+    {
+      "id": "capterra-1c6c0abadadd",
+      "topic": "support",
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "rating": 5,
+      "titleI18n": [
+        "Your Perfect Ally",
+        "완벽한 동맹"
+      ],
+      "summary": [
+        "Reviewer describes Sumsub as a reliable partner that meets compliance needs holistically with excellent support.",
+        "검토자는 Sumsub이 컴플라이언스 요구를 종합적으로 충족하는 신뢰할 수 있는 파트너이며 지원이 훌륭하다고 밝혔다."
+      ]
+    },
+    {
+      "id": "trustpilot-21d3d1b5da5b",
+      "topic": "verification",
+      "url": "https://www.trustpilot.com/reviews/66814959dde044fe2902b8fb",
+      "rating": 5,
+      "titleI18n": [
+        "Sumsub provides very accurate checks of…",
+        "매우 정확한 신분증 검사를 제공"
+      ],
+      "summary": [
+        "Reviewer says Sumsub provides very accurate ID document checks.",
+        "검토자는 Sumsub이 매우 정확한 신분증 검사를 제공한다고 밝혔다."
+      ]
+    },
+    {
+      "id": "trustpilot-f46578e80e6d",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6681494574fcbe9826a5a4d5",
+      "rating": 5,
+      "titleI18n": [
+        "My KYC check was super fast and…",
+        "KYC 확인이 매우 빨랐다"
+      ],
+      "summary": [
+        "Reviewer says the KYC check was fast and user-friendly, taking five minutes.",
+        "검토자는 KYC 확인이 5분 만에 끝날 만큼 빠르고 사용하기 쉬웠다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-14d686b48927",
+      "topic": "verification",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-8890211",
+      "rating": 2.5,
+      "titleI18n": [
+        "QA manager",
+        "QA 매니저"
+      ],
+      "summary": [
+        "Reviewer finds the software easy to navigate but says it lacks fraud detection and prevention methods.",
+        "검토자는 소프트웨어가 사용하기 쉽다고 하면서도 사기 탐지·예방 수단이 부족하다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-7383a6cc7bf6",
+      "topic": "verification",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-8890761",
+      "rating": 3,
+      "titleI18n": [
+        "Fast customer support but too many problems with ID tags",
+        "빠른 고객 지원, 그러나 신분증 검사 문제가 많음"
+      ],
+      "summary": [
+        "Reviewer likes the fast support and quick checks for some countries but reports many faulty document ID check results.",
+        "검토자는 빠른 고객 지원과 일부 국가의 신속한 검사는 좋지만 신분증 검사 결과에 문제가 많다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-d79171b48ec1",
+      "topic": "verification",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-8050358",
+      "rating": 3.5,
+      "titleI18n": [
+        "SumSub is affordable for the basic KYC needs of small companies.",
+        "중소기업의 기본 KYC에는 저렴한 편"
+      ],
+      "summary": [
+        "Reviewer finds the service affordable with reactive support but says almost half of manual ID checks are wrongly rejected with a graphics-editing warning.",
+        "검토자는 가격이 저렴하고 지원이 빠르지만 수동 신분증 검사의 거의 절반이 그래픽 편집 경고로 잘못 거부된다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-bee0d8a4fd6e",
+      "topic": "support",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-8030449",
+      "rating": 3,
+      "titleI18n": [
+        "Easy to use solution for KYC",
+        "사용하기 쉬운 KYC 솔루션"
+      ],
+      "summary": [
+        "Reviewer praises the user-friendly compliance features but says support answers sometimes lack technical depth and sales support responds slowly on add-ons.",
+        "검토자는 사용하기 쉬운 컴플라이언스 기능을 높이 평가하면서도 지원 답변의 기술적 깊이가 부족하고 애드온 문의에 대한 영업 지원이 느리다고 밝혔다."
+      ]
+    },
+    {
+      "id": "g2-87f8efef40d8",
+      "topic": "coverage",
+      "url": "https://www.g2.com/products/sumsub/reviews/sumsub-review-8023922",
+      "rating": 2.5,
+      "titleI18n": [
+        "Okay but better for high volume kyc than enhanced Dd",
+        "무난하지만 강화 실사보다 대량 KYC에 적합"
+      ],
+      "summary": [
+        "Reviewer finds the interface slick and easy to scale but says underlying data is hard to interrogate and the tool is poorly suited to enhanced due diligence.",
+        "검토자는 인터페이스가 세련되고 확장이 쉽지만 기초 데이터를 들여다보기 어렵고 강화된 실사에는 맞지 않는다고 밝혔다."
+      ]
+    },
+    {
+      "id": "capterra-74c77b12ff65",
+      "topic": "pricing",
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "rating": 5,
+      "titleI18n": [
+        "SumSub is a great starting point for small FinTech startups",
+        "소규모 핀테크 스타트업의 좋은 출발점"
+      ],
+      "summary": [
+        "Reviewer likes pay-per-check pricing with no minimum and straightforward APIs but says stats and bulk views are ineffective.",
+        "검토자는 최소 물량 없는 건당 과금과 간단한 API를 높이 평가하면서도 통계와 일괄 보기 기능이 효과적이지 않다고 밝혔다."
+      ]
+    },
+    {
+      "id": "capterra-ae85a1704be9",
+      "topic": "dashboard",
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "rating": 3,
+      "titleI18n": [
+        "Does its job",
+        "역할은 한다"
+      ],
+      "summary": [
+        "Reviewer says the tool detects fraud and fits KYC needs but complains about multi-step manual approvals, duplicate-profile bugs, and misread dates of birth.",
+        "검토자는 사기 탐지와 KYC에는 적합하지만 여러 번 클릭해야 하는 수동 승인, 중복 프로필 버그, 생년월일 오독이 있다고 밝혔다."
+      ]
+    },
+    {
+      "id": "capterra-f60e7cd1972a",
+      "topic": "coverage",
+      "url": "https://www.capterra.com/p/188057/KYC-AML-Platform/reviews/",
+      "rating": 4,
+      "titleI18n": [
+        "The best solution on the market overall.",
+        "전반적으로 시장에서 최고의 솔루션"
+      ],
+      "summary": [
+        "Reviewer finds the product feature-rich and affordable with good support but notes processing speed issues and no company-name screening outside full KYB.",
+        "검토자는 기능이 풍부하고 가격이 저렴하며 지원이 좋다고 하면서도 처리 속도 문제와 전체 KYB 외에는 회사명 제재 목록 스크리닝이 없다고 밝혔다."
+      ]
+    }
+  ]
+}

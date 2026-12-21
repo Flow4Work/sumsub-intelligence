@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+.next-*/
+*.tsbuildinfo
+
+# local environment (never commit secrets)
+.env*
+!.env.example
+
+# local SQLite working copy (seed/workspace.sqlite is the deployment snapshot)
+/data/
+
+# local tooling
+.vercel
+.parallel/
+tsconfig.parallel-*.json
+
+# internal research / factory workspace
+.research/
+factory/
+
+*.bak

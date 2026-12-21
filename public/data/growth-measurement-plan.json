@@ -1,0 +1,141 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://careers.sumsub.com/jobs/8269151-marketing-automation-specialist-middle",
+  "identity": "Anonymous contact key before signup; merge to the account after signup. Send IDs, plan codes and categories only; never send identity documents, applicant names, raw search text or payment details. Server events are the source of truth; respect consent and regional data rules.",
+  "events": [
+    [
+      "page_view",
+      "First visible page per session",
+      "client",
+      "path,locale,device,utm_source,utm_medium,utm_campaign,experiment_variant"
+    ],
+    [
+      "pricing_viewed",
+      "Pricing page enters viewport",
+      "client",
+      "session_id,entry_source"
+    ],
+    [
+      "calculator_used",
+      "Volume or product selector changed",
+      "client",
+      "product, volume_band,plan_shown"
+    ],
+    [
+      "docs_viewed",
+      "Developer docs page viewed",
+      "client",
+      "doc_path,section"
+    ],
+    [
+      "signup_started",
+      "Sign-up form opened",
+      "client",
+      "plan_shown,entry_source"
+    ],
+    [
+      "signup_completed",
+      "Account created",
+      "server",
+      "account_id,plan_code,entry_source"
+    ],
+    [
+      "sandbox_activated",
+      "First sandbox verification via API",
+      "server",
+      "account_id,method,product"
+    ],
+    [
+      "trial_offer_viewed",
+      "Trial terms displayed",
+      "client",
+      "plan_code,trial_length,free_checks"
+    ],
+    [
+      "trial_started",
+      "Trial confirmed by billing system",
+      "server",
+      "subscription_id,trial_end_at,plan_code"
+    ],
+    [
+      "first_verification",
+      "First live successful verification",
+      "server",
+      "account_id,product,country"
+    ],
+    [
+      "integration_connected",
+      "Webhook or connector enabled",
+      "server",
+      "account_id,integration_type"
+    ],
+    [
+      "subscription_paid",
+      "Payment confirmed by billing webhook",
+      "server",
+      "subscription_id,payment_id,amount,currency"
+    ],
+    [
+      "support_ticket_created",
+      "Ticket created",
+      "server",
+      "account_id,category,severity"
+    ],
+    [
+      "review_submitted",
+      "Public review request completed",
+      "server",
+      "platform,rating_bucket"
+    ],
+    [
+      "subscription_cancelled",
+      "Cancellation confirmed",
+      "server",
+      "subscription_id,reason_category"
+    ]
+  ],
+  "funnels": [
+    {
+      "name": "Acquisition",
+      "steps": [
+        "page_view",
+        "pricing_viewed",
+        "signup_completed"
+      ],
+      "window": "14 days; unique visitors, cohort by first touch"
+    },
+    {
+      "name": "Trial activation",
+      "steps": [
+        "signup_completed",
+        "sandbox_activated",
+        "trial_started"
+      ],
+      "window": "14-day trial window; exclude accounts never offered a trial"
+    },
+    {
+      "name": "Trial to paid",
+      "steps": [
+        "trial_started",
+        "subscription_paid"
+      ],
+      "window": "Trial end + 30 days; mature cohorts only"
+    },
+    {
+      "name": "Direct paid",
+      "steps": [
+        "signup_completed",
+        "subscription_paid"
+      ],
+      "window": "14 days; exclude any trial_started before payment"
+    }
+  ],
+  "guardrails": [
+    "Failed verifications per 1,000 attempts by client cohort",
+    "Support tickets per 1,000 verifications",
+    "End-user 1-star reviews per month",
+    "CAC = channel cost / retained paid accounts",
+    "Time to first live verification"
+  ],
+  "experiments": "Account-level stable assignment, intent-to-treat, segment by region/plan/channel; baseline-derived MDE and power, pre-registered sample/window, check SRM, 95% CI and guardrails. No results before actual data."
+}
