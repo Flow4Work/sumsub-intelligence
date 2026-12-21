@@ -4,6 +4,7 @@ import { createHash, randomBytes, randomUUID, timingSafeEqual } from 'node:crypt
 import { dirname, resolve } from 'node:path';
 import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { Actor, Entry, Fields, Kind, Role, Workspace, getProgress, kinds, roles, shareSections, mediaLink, taskStates, campaignStates, outreachStates } from './types';
+import {evaluate,linkedCreatorVideos} from './kol-evaluation';
 
 type DbRow = {id:string;kind:Kind;parent:string;fields:string;created:string;updated:string;deleted:number};
 type FileRow = {name:string; mime:string; content:Uint8Array};
@@ -113,15 +114,35 @@ export function access({token='',name='',local=false,viewer=false}:{token?:strin
  });
 }
 export function logout(secret?:string) { if(secret) db().prepare('DELETE FROM sessions WHERE hash=?').run(digest(secret)); }
+/* Public portfolio: visitors receive each creator's final outreach score only. The inputs, overrides and
+   collection records behind a score stay on the server; see creator-scoring.ts for what is kept. */
+const privateCreatorFields=/^(?:scoreOverride|scoreBasis|uploadsSampled|shortsSample|fit|fitKo|countryBasis|countrySource|subscriberSource|metricsSource|selectionNote|selectionAction|selectionAt|qualificationReason|researchNotes|analystNotes?)$/i;
+const privateVideoFields=/^(?:sampleType|sampleNote|metricsSource|collectionNote|collectionBatch|researchProject)$/;
+function publishPublicEntry(entry:Entry,loaded:Entry[],fields:Fields){
+ if(entry.kind==='creator'){
+  if(entry.fields.scoutProgram){
+   try{
+    const a=evaluate(entry,loaded.filter(v=>v.kind==='video'&&v.parent===entry.id),Date.now(),linkedCreatorVideos(entry,loaded));
+    if(a.score!==null)fields.outreachScore=String(a.score);
+   }catch{/* the stored value is kept below when evaluation is unavailable */}
+  }
+  if(!fields.outreachScore&&Number(entry.fields.scoreOverride)>0)fields.outreachScore=String(Math.min(100,Number(entry.fields.scoreOverride)));
+  for(const name of Object.keys(fields))if(privateCreatorFields.test(name))delete fields[name];
+ }
+ if(entry.kind==='video')for(const name of Object.keys(fields))if(privateVideoFields.test(name))delete fields[name];
+}
 export function getWorkspace(actor:Actor):Workspace {
  const setting=db().prepare("SELECT value FROM workspace WHERE key='name'").get() as {value:string}|undefined;
- const records = all().filter(entry => entry.kind !== 'invite' || actor.role === 'Owner').map(entry => {
+ // loaded holds the complete records; the public branch below narrows them before anything leaves the server.
+ const loaded = all().filter(entry => entry.kind !== 'invite' || actor.role === 'Owner');
+ const records = loaded.map(entry => {
   if (actor.role === 'Viewer' && isPublicDemo()) {
    const fields = Object.fromEntries(Object.entries(entry.fields)
     .filter(([name]) => !/^(?:hash|contact(?:Email|Phone)?|(?:business|personal)?email(?:Address)?|phone(?:Number)?|whatsapp)$/i.test(name))
     .map(([name, value]) => [name, typeof value === 'string' ? value.replace(/(?:mailto:)?[\w.+%-]+@[\w.-]+\.[a-z]{2,}/gi, '') : value]));
    if (entry.kind === 'creator' && (entry.fields.contact || entry.fields.email)) fields.contactAvailable = 'Yes';
    if (entry.kind === 'creator' && /[\w.+-]+@[\w.-]+\.[a-z]{2,}/i.test(entry.fields.biography || '')) fields.bioContactAvailable = 'Yes';
+   publishPublicEntry(entry,loaded,fields);
    return { ...entry, fields };
   }
   if (entry.kind !== 'invite' && entry.kind !== 'share') return entry;
