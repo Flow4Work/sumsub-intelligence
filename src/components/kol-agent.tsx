@@ -51,10 +51,10 @@ export function KolAgent({tab='discover',market='KR'}:{tab?:string;market?:'KR'|
    const next=Math.max(1,Math.floor((available-2)/rowHeight));
    setPageSize(old=>old===next?old:next);
   };
+  // Only the viewport height decides the page size. Watching the table as well made the size flip back and forth when row heights differed.
   const observer=new ResizeObserver(fit);observer.observe(el);
-  const table=el.querySelector('table');if(table)observer.observe(table);
   fit();return()=>observer.disconnect();
- },[tab,rows.length,pageSize,p]);
+ },[tab,rows.length]);
  const change=async(e:Entry,action:'save'|'exclude'|'remove')=>{if(Object.hasOwn(pending,e.id))return;setPending(prev=>({...prev,[e.id]:action==='save'}));try{await mutate({action:'kolSelection',kind:'creator',id:e.id,selection:action})}catch(err){toast((err as Error).message)}finally{setPending(prev=>{const next={...prev};delete next[e.id];return next})}};
  const filter=(setter:(v:string)=>void)=>(v:string)=>{setter(v);setPage(0)};
  const opts=(allLabel:string,values:string[])=>[{value:'all',label:allLabel},...values.map(v=>({value:v,label:v}))];
